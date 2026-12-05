@@ -1,0 +1,21 @@
+[dotfiles]
+"~/.config/mise/config.toml" = {}
+"~/.config/starship.toml" = {}
+"~/.gitconfig" = {}
+"~/.gitignore_global" = {}
+"~/.oh-my-zsh/custom/aliases.zsh" = {}
+"~/.vimrc" = {}
+"~/.zshrc" = {}
+"~/Library/Application Support/com.mitchellh.ghostty" = {}
+
+[bootstrap.packages]
+
+[bootstrap.macos.dock]
+autohide = true
+tilesize = 42
+
+[tools]
+
+[settings]
+dotfiles.root = "~/.dotfiles"
+experimental = true

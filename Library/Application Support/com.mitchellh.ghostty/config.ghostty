@@ -1,0 +1,16 @@
+font-family = FiraCode Nerd Font Mono
+font-size = 11
+font-thicken = true
+
+theme = Snazzy
+#theme = Catppuccin Frappe
+
+background-opacity = 0.95
+
+window-height = 95
+window-width = 146
+
+tab-inherit-working-directory = false
+window-inherit-working-directory = false
+
+keybind = unconsumed:super+,=text:\x1bqghostty +edit-config\x0d

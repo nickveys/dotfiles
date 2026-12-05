@@ -1,0 +1,38 @@
+[color]
+	ui = auto
+[user]
+	name = Nick Veys
+	email = nick@elixir.blue
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKXGNO/ZBj8ent3mDzUrspzR4RsLwGYXOkdvWOD1+q90
+[core]
+	excludesfile = /Users/nick/.gitignore_global
+[difftool "sourcetree"]
+	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
+	path = 
+[push]
+	default = simple
+[difftool]
+	prompt = false
+[mergetool]
+	prompt = false
+[alias]
+    st = status -s
+    co = checkout
+    ci = commit
+[pull]
+	rebase = false
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+[commit]
+	gpgsign = true
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[init]
+	defaultBranch = main
+[credential]
+	helper = 
